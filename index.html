@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <title>Food Delivery App</title>
+</head>
+
+<body class="bg-[#fafaf7] overflow-x-hidden	">
+  <section class="relative min-h-screen w-full">
+    <!-- Background image -->
+    <div class="absolute inset-0 w-full h-full bg-cover bg-center" style="background-image: url('assets/hero.png')">
+      <div class="absolute inset-0 bg-black bg-opacity-50 h-full flex flex-col">
+        <!-- Navigation with container -->
+        <nav class="w-full">
+          <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between p-3 sm:p-4 lg:p-5 text-white">
+            <!-- Social icons - already responsive -->
+            <div class="hidden sm:flex space-x-4">
+              <i class="fa fa-twitter text-lg hover:text-red-500 cursor-pointer transition-colors"></i>
+              <i class="fa fa-facebook-f text-lg hover:text-red-500 cursor-pointer transition-colors"></i>
+              <i class="fa fa-instagram text-lg hover:text-red-500 cursor-pointer transition-colors"></i>
+            </div>
+
+            <!-- Logo - Adjusting size for mobile -->
+            <div class="mb-3 sm:mb-0">
+              <img src="assets/logo.png" alt="Logo" class="h-6 sm:h-8 lg:h-10">
+            </div>
+
+            <!-- Order button - Adjusting size and padding -->
+            <div class="mb-3 sm:mb-0">
+              <button class="border border-white text-white px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base rounded hover:bg-red-500 hover:border-red-500 transition-all duration-300">
+                ORDER ONLINE
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Menu links - Adjusting spacing -->
+        <div class="flex flex-col sm:flex-row justify-center text-gray-300 py-2 sm:py-4 space-y-1 sm:space-y-0">
+          <a href="#" class="text-center hover:text-white px-2 sm:px-4 text-sm sm:text-base">HOME</a>
+          <a href="#" class="text-center hover:text-white px-4">OUR MENU</a>
+          <a href="#" class="text-center hover:text-white px-4">ABOUT</a>
+          <a href="#" class="text-center hover:text-white px-4">OFFERS</a>
+          <a href="#" class="text-center hover:text-white px-4">CONTACT</a>
+        </div>
+
+        <!-- Main content -->
+        <div class="text-center text-white px-4 flex-grow flex flex-col justify-center items-center">
+          <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 max-w-4xl">
+            Authentic Italian Pizzeria
+          </h1>
+          <p class="text-base sm:text-lg md:text-xl max-w-2xl mb-8">
+            Et praesent nulla urna consequat dui arcu cursus diam fringilla libero risus,
+            aliquam diam, aliquam ullamcorper urna pulvinar velit suspendisse aliquam lacus
+            sollicitudin mauris.
+          </p>
+          <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <button class="bg-red-600 text-white px-6 py-3 rounded hover:bg-red-700 transition">
+              BOOK A TABLE
+            </button>
+            <button class="border border-white text-white px-6 py-3 rounded hover:bg-white hover:text-black transition">
+              TAKEAWAY
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pt-24 sm:pt-32 md:pt-40 pb-8 sm:pb-12 md:pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 text-center">
+        <!-- Fresh Ingredients -->
+        <div class="flex flex-col items-center bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+          <div class="relative -mt-16 mb-6">
+            <img src="assets/image1.png" alt="Fresh Ingredients"
+              class="w-28 h-28 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-full shadow-xl ring-4 ring-white transition-transform hover:scale-105 duration-300 object-cover" />
+          </div>
+          <h2 class="text-lg sm:text-xl md:text-2xl font-bold text-red-600 mb-3">
+            Fresh Ingredients
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+            Risus egestas felis, purus ultricies tortor feugiat aliquam euismod
+            senectus sed amet felis viverra mi bibendum.
+          </p>
+        </div>
+
+        <!-- Handmade Mozzarella -->
+        <div class="flex flex-col items-center bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <div class="relative -mt-16 mb-6">
+            <img src="assets/image2.png" alt="Handmade Mozarella"
+              class="w-28 h-28 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-full shadow-lg transition-transform hover:scale-105 duration-300" />
+          </div>
+          <h2 class="text-lg sm:text-xl md:text-2xl font-bold text-red-600 mb-3">
+            Handmade Mozarella
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+            Feugiat neque, rhoncus suspendisse proin amet aliquet diam pretium
+            condimentum nisl tempus risus imperdiet egestas sit.
+          </p>
+        </div>
+
+        <!-- "Secret Recipe" Sauce -->
+        <div class="flex flex-col items-center bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <div class="relative -mt-16 mb-6">
+            <img src="assets/image3.png" alt="Secret Recipe Sauce"
+              class="w-28 h-28 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-full shadow-lg transition-transform hover:scale-105 duration-300" />
+          </div>
+          <h2 class="text-lg sm:text-xl md:text-2xl font-bold text-red-600 mb-3">
+            "Secret Recipe" Sauce
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 font-light leading-relaxed">
+            Placerat id sagittis dolor dictum sit ante dui varius dui eu iaculis
+            pellentesque nam lobortis lectus.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative bg-cover bg-center min-h-[80vh] sm:min-h-[70vh] md:min-h-[60vh] lg:min-h-[50vh]"
+    style="background-image: url('assets/hero2.png')">
+    <div class="absolute inset-0 bg-black bg-opacity-80">
+      <div class="container mx-auto px-4 py-8 h-full">
+        <div class="flex flex-col lg:flex-row h-full items-center gap-6 lg:gap-12">
+          <!-- Heading Section -->
+          <div class="w-full lg:w-1/3 text-center lg:text-left text-white">
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-3 lg:mb-4">
+              Bringing Happiness To You
+            </h1>
+            <p class="text-sm sm:text-base lg:text-lg px-4 lg:px-0">
+              Tellus id nisl quis at sollicitudin nisl nisi tincidunt purus.
+            </p>
+          </div>
+
+          <!-- Services Section -->
+          <div class="w-full lg:w-2/3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 justify-items-center text-white">
+              <!-- Online Delivery -->
+              <div
+                class="w-32 sm:w-36 lg:w-40 p-3 sm:p-4 lg:p-6 bg-[#E4012F] rounded-full shadow-lg text-center transform transition-transform hover:scale-105">
+                <i class="fa fa-mobile text-xl sm:text-2xl lg:text-3xl mb-1 sm:mb-2"></i>
+                <h2 class="text-base sm:text-lg lg:text-xl font-semibold mb-1 sm:mb-2">Online Delivery</h2>
+                <p class="text-xs sm:text-sm">ORDER ONLINE</p>
+              </div>
+
+              <!-- Click & Collect -->
+              <div
+                class="w-32 sm:w-36 lg:w-40 p-3 sm:p-4 lg:p-6 bg-white bg-opacity-20 rounded-full shadow-lg text-center transform transition-transform hover:scale-105">
+                <i class="fa fa-coffee text-xl sm:text-2xl lg:text-3xl mb-1 sm:mb-2"></i>
+                <h2 class="text-base sm:text-lg lg:text-xl font-semibold mb-1 sm:mb-2">Click & Collect</h2>
+                <p class="text-xs sm:text-sm">TAKEOUT ORDER</p>
+              </div>
+
+              <!-- Restaurant Dining -->
+              <div
+                class="w-32 sm:w-36 lg:w-40 p-3 sm:p-4 lg:p-6 bg-white bg-opacity-20 rounded-full shadow-lg text-center transform transition-transform hover:scale-105 sm:col-span-2 lg:col-span-1">
+                <p class="text-2xl sm:text-3xl lg:text-4xl mb-1 sm:mb-2">&#127829;</p>
+                <h2 class="text-base sm:text-lg lg:text-xl font-semibold mb-1 sm:mb-2">Restaurant Dining</h2>
+                <p class="text-xs sm:text-sm">BOOK A TABLE</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="py-16 text-center">
+    <!-- Subtitle -->
+    <p class="text-red-600 font-semibold text-xs sm:text-sm md:text-base uppercase mb-2">
+      Choose your Flavor
+    </p>
+
+    <!-- Main Heading -->
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+      Food that brings people together!
+    </h1>
+
+    <!-- Description -->
+    <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-6">
+      Cursus ultricies in maecenas pulvinar ultrices integer quam amet, semper dictumst sit interdum ut venenatis
+      pellentesque nunc.
+    </p>
+
+    <!-- Button -->
+    <button
+      class="px-6 sm:px-8 py-3 border border-red-600 text-red-600 font-semibold text-sm sm:text-base uppercase tracking-wide hover:bg-red-600 hover:text-white transition-colors">
+      View All Menu
+    </button>
+  </section>
+
+  <section>
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-12 text-center">
+      <!-- Pasta Section -->
+      <div class="flex flex-col items-center p-6 sm:-mt-10 md:-mt-20">
+        <img src="assets/item1.png" alt="Fresh Ingredients"
+          class="w-60 h-60 sm:w-70 sm:h-70 rounded-full mb-6 transition-transform duration-300 hover:-translate-y-2" />
+        <h1 class="text-xl sm:text-2xl font-bold text-red-600 mb-3">Pasta</h1>
+      </div>
+
+      <!-- Pizza Section -->
+      <div class="flex flex-col items-center p-6 sm:-mt-10 md:-mt-20">
+        <img src="assets/item2.png" alt="Handmade Mozarella"
+          class="w-60 h-60 sm:w-70 sm:h-70 rounded-full mb-6 transition-transform duration-300 hover:-translate-y-2" />
+        <h1 class="text-xl sm:text-2xl font-bold text-red-600 mb-3">Pizza</h1>
+      </div>
+
+      <!-- Dessert Section -->
+      <div class="flex flex-col items-center p-6 sm:-mt-10 md:-mt-20">
+        <img src="assets/item3.png" alt="Secret Recipe Sauce"
+          class="w-60 h-60 sm:w-70 sm:h-70 rounded-full mb-6 transition-transform duration-300 hover:-translate-y-2" />
+        <h1 class="text-xl sm:text-2xl font-bold text-red-600 mb-3">Dessert</h1>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="max-w-7xl mx-auto px-6">
+    <!-- Header with title and button -->
+    <div class="flex justify-between items-center mb-8">
+      <h1 class="text-4xl font-bold text-gray-900">Best Deals!</h1>
+      <button
+        class="px-6 py-2 border-2 border-red-500 text-red-500 font-semibold hover:bg-red-500 hover:text-white transition-colors duration-300 rounded-md">
+        VIEW ALL
+      </button>
+    </div>
+
+    <!-- Product Layout -->
+    <div class="space-y-6">
+      <!-- First Row with full-width Image -->
+      <div class="w-full">
+        <img src="assets/product1.png" alt="Product 1"
+          class="w-full h-auto rounded-lg shadow-lg hover:scale-105 transition-transform duration-300" />
+      </div>
+
+      <!-- Second Row with two half-width Images -->
+      <div class="grid grid-cols-2 gap-6">
+        <div>
+          <img src="assets/product2.png" alt="Product 2"
+            class="w-full h-auto rounded-lg shadow-lg hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div>
+          <img src="assets/product3.png" alt="Product 3"
+            class="w-full h-auto rounded-lg shadow-lg hover:scale-105 transition-transform duration-300" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 text-center">
+    <!-- Subtitle -->
+    <p class="text-red-600 font-semibold text-xs sm:text-sm md:text-base uppercase mb-2">
+      Our Location
+    </p>
+
+    <!-- Main Heading -->
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+      Find The Pizzeria near you
+    </h1>
+
+    <!-- Description -->
+    <p class="text-gray-600 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-6">
+      Cursus ultricies in maecenas pulvinar ultrices integer quam amet, semper dictumst sit interdum ut venenatis
+      pellentesque.
+    </p>
+
+    <!-- Button -->
+    <button
+      class="px-6 sm:px-8 py-3 border border-red-600 text-red-600 font-semibold text-sm sm:text-base uppercase tracking-wide hover:bg-red-600 hover:text-white transition-colors">
+      View All Menu
+    </button>
+  </section>
+
+
+  <section class="pb-20 px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 text-center">
+      <!-- Rome Location -->
+      <div class="space-y-4">
+        <h1 class="text-3xl sm:text-2xl md:text-3xl font-bold text-red-500">Rome</h1>
+        <div class="space-y-2">
+          <p class="text-gray-700">Via di S. Vincenzo, 12/34A,</p>
+          <p class="text-gray-700">00123 Roma RM, Italy.</p>
+          <p class="text-gray-700">+39 123 456 7890</p>
+        </div>
+      </div>
+
+      <!-- Florence Location -->
+      <div class="space-y-4">
+        <h1 class="text-3xl sm:text-2xl md:text-3xl font-bold text-red-500">Florence</h1>
+        <div class="space-y-2">
+          <p class="text-gray-700">Viale Belfiore, 50, 50144</p>
+          <p class="text-gray-700">Firenze FI, Italy.</p>
+          <p class="text-gray-700">+39 123 456 7890</p>
+        </div>
+      </div>
+
+      <!-- Bologna Location -->
+      <div class="space-y-4">
+        <h1 class="text-3xl sm:text-2xl md:text-3xl font-bold text-red-500">Bologna</h1>
+        <div class="space-y-2">
+          <p class="text-gray-700">Via delle Lame, 55, 40122</p>
+          <p class="text-gray-700">Bologna BO, Italy.</p>
+          <p class="text-gray-700">+39 123 456 7890</p>
+        </div>
+      </div>
+
+      <!-- Venice Location -->
+      <div class="space-y-4">
+        <h1 class="text-3xl sm:text-2xl md:text-3xl font-bold text-red-500">Venice</h1>
+        <div class="space-y-2">
+          <p class="text-gray-700">S. Marco, 615, 30124 Venezia</p>
+          <p class="text-gray-700">VE, Italy.</p>
+          <p class="text-gray-700">+39 123 456 7890</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-white py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row items-start justify-between gap-8">
+        <!-- Left Column -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <p class="text-red-500 font-medium mb-2 md:mb-4">Join The Table</p>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+            Franchise<br>
+            Opportunities
+          </h1>
+        </div>
+
+        <!-- Right Column -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+          <p class="text-gray-600 mb-6 md:mb-8 text-base sm:text-lg">
+            Fermentum non quis vitae viverra ipsum eget tincidunt consequat ac velit
+            leo, rutrum tellus augue dolor leo massa augue rhoncus pellentesque
+            pulvinar pellentesque potenti cras arcu praesent urna a, vitae mattis
+            pellentesque rhoncus cursus enim ac eu justo.
+          </p>
+
+          <button
+            class="inline-block px-6 sm:px-8 py-2 sm:py-3 border-2 border-red-500 text-red-500 font-medium hover:bg-red-500 hover:text-white transition duration-300">
+            GET IN TOUCH
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-[#F7F6F1] pt-10 md:pt-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+      <!-- Left Content -->
+      <div class="md:w-1/2 space-y-4 md:space-y-6 text-center md:text-left">
+        <h1 class="text-3xl sm:text-4xl font-bold text-gray-900">Free Delivery!</h1>
+        <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 leading-tight">
+          Download the App now!
+        </h2>
+        <p class="text-gray-600 text-base sm:text-lg max-w-lg mx-auto md:mx-0">
+          Malesuada dignissim non, aliquam id tincidunt amet in sed et gravida pulvinar ipsum mauris etiam mattis nisl.
+        </p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-4">
+          <button
+            class="flex items-center gap-2 px-4 py-2 sm:px-6 sm:py-3 border-2 border-red-500 text-red-500 hover:bg-red-500 hover:text-white transition-colors">
+            <i class="fa fa-play text-sm"></i>
+            <span class="font-semibold">GOOGLE PLAY</span>
+          </button>
+          <button
+            class="flex items-center gap-2 px-4 py-2 sm:px-6 sm:py-3 border-2 border-red-500 text-red-500 hover:bg-red-500 hover:text-white transition-colors">
+            <i class="fa fa-dot-circle-o text-sm"></i>
+            <span class="font-semibold">APP STORE</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="md:w-1/2">
+        <img src="assets/mobile.png" alt="Mobile App Screenshot"
+          class="w-full max-w-xs sm:max-w-sm md:max-w-md mx-auto">
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-white py-8 md:py-16">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pb-8 md:pb-16">
+      <!-- Logo and Description Section -->
+      <div class="space-y-4">
+        <img src="assets/redlogo.png" alt="The Pizzeria Logo" class="h-8">
+        <p class="text-gray-600 text-sm hover:text-red-600">
+          Vivamus convallis fermen sollicitudin et, vitae elit in vel ultrices sed in urna ipsum ullamcorper auctor.
+        </p>
+        <div class="flex space-x-4">
+          <i class="fa fa-twitter text-gray-600 hover:text-red-600 cursor-pointer"></i>
+          <i class="fa fa-facebook-f text-gray-600 hover:text-red-600 cursor-pointer"></i>
+          <i class="fa fa-instagram text-gray-600 hover:text-red-600 cursor-pointer"></i>
+        </div>
+      </div>
+
+      <!-- About Us Section -->
+      <div>
+        <h1 class="text-xl font-semibold mb-4">About Us</h1>
+        <ul class="space-y-2">
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Our Story</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Our Locations</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Current Deals</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Contact Us</li>
+        </ul>
+      </div>
+
+      <!-- Our Menu Section -->
+      <div>
+        <h1 class="text-xl font-semibold mb-4">Our Menu</h1>
+        <ul class="space-y-2">
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Pizza</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Pasta</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Dessert</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">Take & Bake</li>
+        </ul>
+      </div>
+
+      <!-- Our Location Section -->
+      <div>
+        <h1 class="text-xl font-semibold mb-4">Our Location</h1>
+        <ul class="space-y-2">
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">The Pizzeria Rome</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">The Pizzeria Madrid</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">The Pizzeria Paris</li>
+          <li class="text-gray-600 hover:text-red-600 cursor-pointer">The Pizzeria Miami</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-[#FECC01] my-4 md:my-8">
+
+    <!-- Copyright Section -->
+    <div class="px-4 sm:px-6 lg:px-8">
+      <div
+        class="flex flex-col items-center max-w-7xl mx-auto md:flex-row justify-between text-gray-600 text-sm space-y-2 md:space-y-0">
+        <p class="hover:text-red-600">Copyright © 2024 The Pizzeria</p>
+        <p class="hover:text-red-600">Powered by The Pizzeria</p>
+      </div>
+    </div>
+  </footer>
+
+</html>
